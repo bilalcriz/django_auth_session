@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>home page</title>
+  </head>
+  <body>
+    {% csrf_token %}
+    
+  <h2>Welcome {{ user.username }}</h2>
+  <p>Email: {{ user.email }}</p>
+    {% if up.profile_pic %}
+    <img src="{{ up.profile_pic.url }}" width="150" height="150">
+   
+    {% else %}
+    <p>No profile picture uploaded</p>
+    {% endif %}
+  </body>
+</html>
+
+
